@@ -1,10 +1,16 @@
 ---
 type: term
 title: Egress Tier
-canonical_source: ../../GLOSSARY.md
-related:
-  - ../projects/contextboundary.md
-  - ../relationships/contextboundary-sthala.md
+description: "Egress Tier: the locked classification of where data may flow."
+sources:
+  - id: glossary
+    resource: https://github.com/kannanokannan/context-stack/blob/main/GLOSSARY.md
+    title: GLOSSARY.md
+    author: "human:kannanokannan"
+generated: { by: "chanakya/claude-opus-5-5", at: "2026-11-28T00:00:00Z" }
+status: stable
+stale_after: "2027-11-28T00:00:00Z"
+x-contextops-owner: "human:kannanokannan"
 ---
 
 # Egress Tier
@@ -18,3 +24,8 @@ Locked tier numbering:
 - Tier III: explicit per-call API escalation; least restrictive.
 
 Use `Egress Tier`. Do not use `Privacy Tier`.
+
+## Related
+
+- [ContextBoundary](../projects/contextboundary.md)
+- [ContextBoundary and Sthala](../relationships/contextboundary-sthala.md)

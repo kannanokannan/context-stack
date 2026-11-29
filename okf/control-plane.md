@@ -1,12 +1,16 @@
 ---
 type: operating_model
 title: Context Stack Control Plane
-canonical_source: ../STACK_MANAGEMENT.md
-related:
-  - ./family-doctrine.md
-  - ./projects/contextops.md
-  - ./projects/contextboundary.md
-  - ./projects/sthala.md
+description: "What the context-stack control plane owns and does not own."
+sources:
+  - id: stack-management
+    resource: https://github.com/kannanokannan/context-stack/blob/main/STACK_MANAGEMENT.md
+    title: STACK_MANAGEMENT.md
+    author: "human:kannanokannan"
+generated: { by: "chanakya/claude-opus-5-5", at: "2026-11-28T00:00:00Z" }
+status: stable
+stale_after: "2027-05-28T00:00:00Z"
+x-contextops-owner: "human:kannanokannan"
 ---
 
 # Context Stack Control Plane
@@ -29,3 +33,10 @@ It does not own:
 - active planning state
 
 Before changing a pillar repo, check `GLOSSARY.md`, `DECISIONS.md`, `REPO_MAP.md`, and `RELEASE_CHECKLIST.md`.
+
+## Related
+
+- [Family Doctrine](./family-doctrine.md)
+- [ContextOps](./projects/contextops.md)
+- [ContextBoundary](./projects/contextboundary.md)
+- [Sthala](./projects/sthala.md)
