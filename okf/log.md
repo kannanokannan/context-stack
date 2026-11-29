@@ -1,5 +1,12 @@
 # OKF Bridge Log
 
+## 2026-11-28
+
+- **Update**: Moved the bundle to OKF v0.3. Bundle metadata in the root `index.md`; external links are absolute URLs.
+- **Update**: Every concept carries `description`, `sources`, `generated`, `status`, `stale_after` and `x-contextops-owner`. Custom keys follow the `x-` convention.
+- **Update**: `related` frontmatter lists became `## Related` body links, so they are edges in the bundle graph.
+- **Creation**: Added the missing [contextboundary-gw](projects/contextboundary-gw.md) project concept.
+
 ## 2026-06-19
 
 - Added the initial OKF bridge for context-stack.

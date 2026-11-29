@@ -1,11 +1,16 @@
 ---
 type: doctrine
 title: Authority Over Action
-canonical_source: ../../ContextOps/agent-authority.md
-related:
- - ./control-plane.md
- - ./projects/contextops.md
- - ./projects/contextboundary.md
+description: "Why authority over agent action, not agent capability, is the scarce resource in AI-assisted delivery."
+sources:
+  - id: agent-authority
+    resource: https://github.com/kannanokannan/ContextOps/blob/main/agent-authority.md
+    title: ContextOps agent-authority.md
+    author: "human:kannanokannan"
+generated: { by: "chanakya/claude-opus-5-5", at: "2026-11-28T00:00:00Z" }
+status: stable
+stale_after: "2027-11-28T00:00:00Z"
+x-contextops-owner: "human:kannanokannan"
 ---
 
 # Authority Over Action
@@ -34,3 +39,9 @@ Capability commoditizes. Authority does not.
 - ContextBoundary agent-authority-enforcement — runtime: identity at invocation, tier gating, audit.
 
 Capability is bought. Authority is designed.
+
+## Related
+
+- [Context Stack Control Plane](./control-plane.md)
+- [ContextOps](./projects/contextops.md)
+- [ContextBoundary](./projects/contextboundary.md)

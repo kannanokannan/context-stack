@@ -1,14 +1,21 @@
 ---
 type: project
 title: ContextBoundary
-github: https://github.com/kannanokannan/ContextBoundary
-canonical_source: ../../REPO_MAP.md
-role: egress governance
-related:
-  - ../terms/egress-tier.md
-  - ../relationships/contextboundary-sthala.md
-  - ./contextops.md
-  - ./sthala.md
+description: "ContextBoundary, the data egress and action governance specification."
+resource: https://github.com/kannanokannan/ContextBoundary
+sources:
+  - id: repo-map
+    resource: https://github.com/kannanokannan/context-stack/blob/main/REPO_MAP.md
+    title: REPO_MAP.md
+    author: "human:kannanokannan"
+  - id: composition
+    resource: https://github.com/kannanokannan/context-stack/blob/main/COMPOSITION.md
+    title: COMPOSITION.md
+    author: "human:kannanokannan"
+generated: { by: "chanakya/claude-opus-5-5", at: "2026-11-28T00:00:00Z" }
+status: stable
+stale_after: "2027-05-28T00:00:00Z"
+x-contextops-owner: "human:kannanokannan"
 ---
 
 # ContextBoundary
@@ -24,3 +31,10 @@ It owns:
 - ContextOps bridge mapping
 
 ContextBoundary is deployment-agnostic. It governs egress regardless of where AI runs.
+
+## Related
+
+- [Egress Tier](../terms/egress-tier.md)
+- [ContextBoundary and Sthala](../relationships/contextboundary-sthala.md)
+- [ContextOps](./contextops.md)
+- [Sthala](./sthala.md)
