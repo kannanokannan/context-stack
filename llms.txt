@@ -41,6 +41,7 @@ ContextBoundary is deployment-agnostic. ContextOps and ContextBoundary are the s
 - [STACK_MANAGEMENT.md](https://github.com/kannanokannan/context-stack/blob/main/STACK_MANAGEMENT.md): Operating model for managing the repos as one stack
 - [REPO_MAP.md](https://github.com/kannanokannan/context-stack/blob/main/REPO_MAP.md): Repo ownership boundaries
 - [RELEASE_CHECKLIST.md](https://github.com/kannanokannan/context-stack/blob/main/RELEASE_CHECKLIST.md): Pre-flight and release checks
+- [VERSIONING.md](https://github.com/kannanokannan/context-stack/blob/main/VERSIONING.md): How documents and Core releases are versioned; Core 1.0 is not yet cut
 
 ## Authority Boundaries
 
