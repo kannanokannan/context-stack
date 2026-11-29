@@ -33,6 +33,7 @@ All Apache 2.0. All at github.com/kannanokannan.
 - **REPO_MAP.md** — repo ownership boundaries
 - **stack-maturity-snapshot.md** — derivative cross-project maturity view
 - **RELEASE_CHECKLIST.md** — pre-flight and release checks
+- **VERSIONING.md** — how documents and Core releases are versioned, and what a version promises
 - **okf/** — OKF-style bridge for agent-readable navigation; canonical sources remain the files above
 
 ## OKF Bridge
