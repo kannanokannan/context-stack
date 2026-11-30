@@ -1,5 +1,9 @@
 # OKF Bridge Log
 
+## 2026-11-29
+
+- **Update**: Added the sources that substantiate four concepts, from the A-02 provenance review: control-plane (REPO_MAP, COMPOSITION), contextboundary-gw (the AARM gap analysis, which states the claim ceiling), contextboundary (its README), sthala (DECISIONS).
+
 ## 2026-11-28
 
 - **Update**: Moved the bundle to OKF v0.3. Bundle metadata in the root `index.md`; external links are absolute URLs.
