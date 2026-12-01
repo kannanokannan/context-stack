@@ -101,6 +101,18 @@ Ratified 2026-09-15. Published in COMPOSITION.md before this entry existed; reco
 
 ---
 
+## 2026-12-01 — Egress Tier wording
+
+**Decision:** The Egress Tier definitions are reconciled with ContextBoundary `tier-classification.md`, which governs the detail.
+- Tier I never leaves the system **by default**. The only exceptions are the governed, logged crossings listed in `tier-classification.md`: redaction to a lower-tier payload, a receiving zone inside the customer's jurisdiction, or explicit regulatory permission with an audit trail.
+- Tier II may cross only **anonymised or aggregated**, with **consent or contractual basis**. Supersedes "anonymised aggregates only, with consent": consent alone excludes the lawful bases enterprises actually rely on.
+- Tier III and the numbering in the 2026-05-27 entry are unchanged. Tier I remains most restrictive; do not invert.
+- A consumer of the contract (for example Sthala) MAY apply a stricter rule to its own flows.
+
+Ratified 2026-12-01: Tier II by Kannan ("broad"); the Tier I wording by the Chanakya seat under Kannan's delegation (ruling A03 X3-1). Lands in context-stack and ContextBoundary together.
+
+---
+
 ## Cross-Project Anti-Decisions (Standing)
 
 These are permanent constraints across all three projects:

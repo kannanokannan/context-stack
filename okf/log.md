@@ -1,5 +1,9 @@
 # OKF Bridge Log
 
+## 2026-12-01
+
+- **Update**: [Egress Tier](terms/egress-tier.md) follows the 2026-12-01 decision: Tier I never leaves by default; Tier II is anonymised or aggregated, with consent or contractual basis.
+
 ## 2026-11-29
 
 - **Update**: Added the sources that substantiate four concepts, from the A-02 provenance review: control-plane (REPO_MAP, COMPOSITION), contextboundary-gw (the AARM gap analysis, which states the claim ceiling), contextboundary (its README), sthala (DECISIONS).
