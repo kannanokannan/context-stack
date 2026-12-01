@@ -7,7 +7,7 @@ sources:
     resource: https://github.com/kannanokannan/context-stack/blob/main/GLOSSARY.md
     title: GLOSSARY.md
     author: "human:kannanokannan"
-generated: { by: "chanakya/claude-opus-5-5", at: "2026-11-28T00:00:00Z" }
+generated: { by: "chanakya/claude-opus-5-5", at: "2026-12-01T00:00:00Z" }
 status: stable
 stale_after: "2027-11-28T00:00:00Z"
 x-contextops-owner: "human:kannanokannan"
@@ -19,8 +19,8 @@ Egress Tier classifies where data is permitted to flow.
 
 Locked tier numbering:
 
-- Tier I: never leaves the system; most restrictive.
-- Tier II: anonymised aggregates only, with consent.
+- Tier I: never leaves the system by default; exceptions are governed crossings; most restrictive.
+- Tier II: anonymised or aggregated only, with consent or contractual basis.
 - Tier III: explicit per-call API escalation; least restrictive.
 
 Use `Egress Tier`. Do not use `Privacy Tier`.

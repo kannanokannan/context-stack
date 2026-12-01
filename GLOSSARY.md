@@ -71,8 +71,8 @@ Before introducing a new term in any project repo, it must be defined here first
 | Term | Definition |
 |------|-----------|
 | Egress Tier | Classification of where data is permitted to flow. Use "Egress Tier" — never "Privacy Tier" |
-| Tier I | Never leaves the system. Most restrictive. Applies to sovereign data, PII, regulated records |
-| Tier II | Anonymised aggregates only, with consent. Applies to behavioural metrics, derived insights |
+| Tier I | Never leaves the system by default; exceptions are governed crossings (ContextBoundary tier-classification). Most restrictive. Applies to sovereign data, PII, regulated records |
+| Tier II | Anonymised or aggregated only, with consent or contractual basis. Applies to behavioural metrics, derived insights |
 | Tier III | Explicit per-call API escalation. Least restrictive. Applies to public data, sanctioned lookups |
 | Customer Sovereign Zone | Zone 1 — data that never leaves the customer boundary |
 | AMS / Service Vendor Zone | Zone 2 — managed service providers operating in-boundary |
