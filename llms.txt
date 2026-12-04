@@ -25,8 +25,8 @@ This is the unifying principle across all projects. LLMs interpret and narrate. 
 ## The Stack
 
 - [ContextOps](https://github.com/kannanokannan/ContextOps): How an organisation governs its AI context — specification. Status: v0.1 active.
-- [ContextBoundary](https://github.com/kannanokannan/ContextBoundary): Where data is allowed to flow — specification. Status: v0.1 active.
-- [contextboundary-gw](https://github.com/kannanokannan/contextboundary-gw): Reference gateway and conformance suite for ContextBoundary. Status: v1.1.0.
+- [ContextBoundary](https://github.com/kannanokannan/ContextBoundary): Where data is allowed to flow — specification. Status: 1.0.0.
+- [contextboundary-gw](https://github.com/kannanokannan/contextboundary-gw): Reference gateway and conformance suite for ContextBoundary. Status: v2.0.0.
 - [Sthala](https://github.com/kannanokannan/Sthala): Governed runtime placement — reference implementation. Status: v0.1 Alpha.
 - [Griha](https://github.com/kannanokannan/Griha): Worked example for home and edge — reference implementation. Status: Proof of concept.
 
@@ -41,7 +41,7 @@ ContextBoundary is deployment-agnostic. ContextOps and ContextBoundary are the s
 - [STACK_MANAGEMENT.md](https://github.com/kannanokannan/context-stack/blob/main/STACK_MANAGEMENT.md): Operating model for managing the repos as one stack
 - [REPO_MAP.md](https://github.com/kannanokannan/context-stack/blob/main/REPO_MAP.md): Repo ownership boundaries
 - [RELEASE_CHECKLIST.md](https://github.com/kannanokannan/context-stack/blob/main/RELEASE_CHECKLIST.md): Pre-flight and release checks
-- [VERSIONING.md](https://github.com/kannanokannan/context-stack/blob/main/VERSIONING.md): How documents and Core releases are versioned; Core 1.0 is not yet cut
+- [VERSIONING.md](https://github.com/kannanokannan/context-stack/blob/main/VERSIONING.md): How documents and Core releases are versioned; ContextBoundary 1.0.0 is released, Core 1.0 is not yet cut
 
 ## Authority Boundaries
 

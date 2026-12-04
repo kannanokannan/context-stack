@@ -48,10 +48,10 @@ out_of_scope:                   # named, so absence is not read as coverage
 
 Manifests will live in `core/` in this repository, one file per release, and are never edited after release.
 
-**Core 1.0 is not cut.** Per the Core v1.0 plan, it requires, in addition to this policy:
+**Core 1.0 is not cut.** Core pins both specifications, and each must meet the 1.0 bar first: BCP 14 normative language, and a conformance story a third party can test without asking the author.
 
-- RFC 2119 / BCP 14 normative language across the specification documents (not started), and
-- a ContextBoundary conformance clause: what a second implementation must do, and may claim, to conform (not started).
+- **ContextBoundary 1.0.0 is released** (2026-12-03, tag `v1.0.0`). Its own release record is `ContextBoundary/RELEASES.md`, which pins its nine normative documents and its conformance corpus at `contextboundary-gw` v2.0.0. A single-specification release is not a Core release.
+- **ContextOps is 0.x.** It has had no normative-language pass. Core 1.0 is cut after that pass.
 
 Core 1.0 is a specification claim. It is not an AARM conformance claim and is never stated next to one as though it were.
 
@@ -71,12 +71,12 @@ Named so that silence is not read as coverage:
 
 ## 6. Version stories in use today
 
-Recorded so they can be reconciled when Core 1.0 is cut, not before:
+Updated 2026-12-04. Reconciled fully when Core 1.0 is cut:
 
 | Surface | Says | Meaning under this policy |
 |---|---|---|
-| Specification document headers | 0.1 to 0.2.x | Document versions. Authoritative |
-| `ContextOps/framework.yaml` | `version: 0.1` | ContextOps framework version |
-| `contextboundary-gw` | `v1.1.0` (git tag) | Software version of the reference gateway |
+| ContextBoundary document headers | 1.0.0 (tag `v1.0.0`, `RELEASES.md`) | Document versions. Authoritative |
+| ContextOps document headers and `framework.yaml` | 0.x / `version: 0.1` | ContextOps framework version. No stability promise |
+| `contextboundary-gw` | `v2.0.0` (git tag) | Software version of the reference gateway. Not a specification version |
 | This repository's README and `llms.txt` | "coordination baseline: v0.2" | The 2026-06-14 baseline decision. Not a release |
 | Core | none | No Core release has been cut |
