@@ -14,7 +14,7 @@ The context-stack separates interpretation from authority: intelligence proposes
 
 | Project | Kind | Role | Status |
 |---------|------|------|--------|
-| [ContextOps](https://github.com/kannanokannan/ContextOps) | Specification | Organizational context governance | v0.1 active |
+| [ContextOps](https://github.com/kannanokannan/ContextOps) | Specification | Organizational context governance | 0.2.0 |
 | [ContextBoundary](https://github.com/kannanokannan/ContextBoundary) | Specification | Data egress and action governance | 1.0.0 |
 | [contextboundary-gw](https://github.com/kannanokannan/contextboundary-gw) | Reference implementation | Reference gateway and conformance suite | v2.0.0 |
 | [Sthala](https://github.com/kannanokannan/Sthala) | Reference implementation | Governed runtime placement | v0.1 Alpha |
