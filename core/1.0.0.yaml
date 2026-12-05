@@ -1,0 +1,107 @@
+# Core 1.0.0 — the Context Stack specification release.
+# This manifest is the release. It is never edited after release (VERSIONING.md §3).
+
+core: "1.0.0"
+date: 2026-12-05
+
+documents:
+  - repo: ContextBoundary
+    path: boundary-policy-spec.md
+    version: "1.0.0"
+    tag: v1.1.0
+    commit: 6b6e998bfff5fad5e1c33226faddf0eec0bcc2f5
+  - repo: ContextBoundary
+    path: boundary-audit-spec.md
+    version: "1.0.0"
+    tag: v1.1.0
+    commit: 6b6e998bfff5fad5e1c33226faddf0eec0bcc2f5
+  - repo: ContextBoundary
+    path: boundary-conformance-scenarios.md
+    version: "1.1.0"
+    tag: v1.1.0
+    commit: 6b6e998bfff5fad5e1c33226faddf0eec0bcc2f5
+  - repo: ContextBoundary
+    path: CONFORMANCE.md
+    version: "1.0.0"
+    tag: v1.1.0
+    commit: 6b6e998bfff5fad5e1c33226faddf0eec0bcc2f5
+  - repo: ContextBoundary
+    path: CONFORMANCE-CHECKLIST.md
+    version: "1.0.0"
+    tag: v1.1.0
+    commit: 6b6e998bfff5fad5e1c33226faddf0eec0bcc2f5
+  - repo: ContextBoundary
+    path: agent-authority-enforcement.md
+    version: "1.0.0"
+    tag: v1.1.0
+    commit: 6b6e998bfff5fad5e1c33226faddf0eec0bcc2f5
+  - repo: ContextBoundary
+    path: vendor-continuity.md
+    version: "1.0.0"
+    tag: v1.1.0
+    commit: 6b6e998bfff5fad5e1c33226faddf0eec0bcc2f5
+  - repo: ContextBoundary
+    path: tier-classification.md
+    version: "1.0.0"
+    tag: v1.1.0
+    commit: 6b6e998bfff5fad5e1c33226faddf0eec0bcc2f5
+    note: organizational
+  - repo: ContextBoundary
+    path: FRAMEWORK.md
+    version: "1.0.0"
+    tag: v1.1.0
+    commit: 6b6e998bfff5fad5e1c33226faddf0eec0bcc2f5
+    note: organizational
+  - repo: ContextOps
+    path: FRAMEWORK.md
+    version: "1.0.0"
+    tag: v1.0.0
+    commit: 05b17079d5388b8f783a4c7be1b4d94c3c23120e
+  - repo: ContextOps
+    path: agent-authority.md
+    version: "1.0.0"
+    tag: v1.0.0
+    commit: 05b17079d5388b8f783a4c7be1b4d94c3c23120e
+  - repo: ContextOps
+    path: CONFORMANCE.md
+    version: "1.0.0"
+    tag: v1.0.0
+    commit: 05b17079d5388b8f783a4c7be1b4d94c3c23120e
+  - repo: ContextOps
+    path: CONFORMANCE-CHECKLIST.md
+    version: "1.0.0"
+    tag: v1.0.0
+    commit: 05b17079d5388b8f783a4c7be1b4d94c3c23120e
+  - repo: ContextOps
+    path: framework.yaml
+    version: "1.0.0"
+    tag: v1.0.0
+    commit: 05b17079d5388b8f783a4c7be1b4d94c3c23120e
+    note: machine form of FRAMEWORK.md; the prose governs
+
+release_records:
+  - ContextBoundary RELEASES.md 1.1.0
+  - ContextOps RELEASES.md 1.0.0
+
+conformance:
+  ContextBoundary:
+    kind: tested corpus plus declared checklist (CONFORMANCE.md)
+    corpus:
+      repo: contextboundary-gw
+      tag: v2.1.1
+      commit: 0e21d9ca95467d9c07a9dd7ae2f6c612f310aa87
+      scenarios_sha256: 66537c3e20caff2161f0ec2f5de7a7af4c833ec2224feed6a1cd2adeef279a00
+  ContextOps:
+    kind: declaration only (CONFORMANCE.md); self-declared, not independently verified
+
+reference_implementation:
+  repo: contextboundary-gw
+  tag: v2.1.1
+  commit: 0e21d9ca95467d9c07a9dd7ae2f6c612f310aa87
+  note: demonstrates that the ContextBoundary corpus is satisfiable; not a certification
+
+out_of_scope:
+  - ContextBoundary intent-envelope subsystem (implemented in contextboundary-gw, not specified)
+  - informative material in both repositories (diagrams, mappings, patterns, consulting, distributions, examples, the AARM gap analysis)
+  - the reference implementations, the MCP server and the site, which carry their own versions
+  - any AARM conformance claim; the claim ceiling is unchanged
