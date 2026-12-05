@@ -48,10 +48,7 @@ out_of_scope:                   # named, so absence is not read as coverage
 
 Manifests will live in `core/` in this repository, one file per release, and are never edited after release.
 
-**Core 1.0 is not cut.** Core pins both specifications, and each must meet the 1.0 bar first: BCP 14 normative language, and a conformance story a third party can test without asking the author.
-
-- **ContextBoundary 1.0.0 is released** (2026-12-03, tag `v1.0.0`). Its own release record is `ContextBoundary/RELEASES.md`, which pins its nine normative documents and its conformance corpus at `contextboundary-gw` v2.0.0. A single-specification release is not a Core release.
-- **ContextOps is 0.x.** It has had no normative-language pass. Core 1.0 is cut after that pass.
+**Core 1.0.0 is cut** (2026-12-05): `core/1.0.0.yaml`. It pins ContextBoundary 1.1.0 (tag `v1.1.0`) and ContextOps 1.0.0 (tag `v1.0.0`), document by document and commit by commit, with the ContextBoundary corpus at `contextboundary-gw` v2.1.1 and ContextOps conformance by declaration only. Each specification also keeps its own release record (`RELEASES.md`); a single-specification release is not a Core release.
 
 Core 1.0 is a specification claim. It is not an AARM conformance claim and is never stated next to one as though it were.
 
@@ -71,12 +68,12 @@ Named so that silence is not read as coverage:
 
 ## 6. Version stories in use today
 
-Updated 2026-12-04. Reconciled fully when Core 1.0 is cut:
+Reconciled 2026-12-05, when Core 1.0.0 was cut:
 
 | Surface | Says | Meaning under this policy |
 |---|---|---|
-| ContextBoundary document headers | 1.0.0 (tag `v1.0.0`, `RELEASES.md`) | Document versions. Authoritative |
-| ContextOps document headers and `framework.yaml` | 0.2.0 (normative pass, declaration-only conformance) | ContextOps framework version. No stability promise until 1.0.0 |
-| `contextboundary-gw` | `v2.0.0` (git tag) | Software version of the reference gateway. Not a specification version |
-| This repository's README and `llms.txt` | "coordination baseline: v0.2" | The 2026-06-14 baseline decision. Not a release |
-| Core | none | No Core release has been cut |
+| ContextBoundary document headers | 1.0.0, scenarios 1.1.0 (tag `v1.1.0`, `RELEASES.md`) | Document versions. Authoritative |
+| ContextOps document headers and `framework.yaml` | 1.0.0 (tag `v1.0.0`, `RELEASES.md`) | Document versions. Authoritative |
+| `contextboundary-gw` | `v2.1.1` (git tag) | Software version of the reference gateway. Not a specification version |
+| This repository's README and `llms.txt` | "Current release: Core 1.0.0" | Points at the manifest |
+| Core | 1.0.0 (`core/1.0.0.yaml`, tag `core-v1.0.0`) | The specification release a consumer cites |

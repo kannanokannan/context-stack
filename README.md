@@ -2,7 +2,7 @@
 
 Control plane for the Context Stack: canonical terminology, locked decisions, the composition, and stack management.
 
-Current coordination baseline: v0.2. Individual project versions remain listed below.
+Current release: **Core 1.0.0** ([`core/1.0.0.yaml`](core/1.0.0.yaml)). Individual project versions are listed below.
 
 ## The Problem
 
@@ -14,9 +14,9 @@ The context-stack separates interpretation from authority: intelligence proposes
 
 | Project | Kind | Role | Status |
 |---------|------|------|--------|
-| [ContextOps](https://github.com/kannanokannan/ContextOps) | Specification | Organizational context governance | 0.2.0 |
-| [ContextBoundary](https://github.com/kannanokannan/ContextBoundary) | Specification | Data egress and action governance | 1.0.0 |
-| [contextboundary-gw](https://github.com/kannanokannan/contextboundary-gw) | Reference implementation | Reference gateway and conformance suite | v2.0.0 |
+| [ContextOps](https://github.com/kannanokannan/ContextOps) | Specification | Organizational context governance | 1.0.0 |
+| [ContextBoundary](https://github.com/kannanokannan/ContextBoundary) | Specification | Data egress and action governance | 1.1.0 |
+| [contextboundary-gw](https://github.com/kannanokannan/contextboundary-gw) | Reference implementation | Reference gateway and conformance suite | v2.1.1 |
 | [Sthala](https://github.com/kannanokannan/Sthala) | Reference implementation | Governed runtime placement | v0.1 Alpha |
 | [Griha](https://github.com/kannanokannan/Griha) | Reference implementation | Worked example for home and edge; applies Sthala's narrate/compute constraint | Proof of concept |
 

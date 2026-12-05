@@ -4,7 +4,7 @@
 
 context-stack holds the locked terminology, cross-project decisions, and architectural doctrine for the stack at github.com/kannanokannan. It does not contain implementation — that lives in each project repo.
 
-Current coordination baseline: v0.2. This confirms the existing public model and does not introduce a new public layer.
+Current release: Core 1.0.0 (core/1.0.0.yaml), pinning ContextBoundary 1.1.0 and ContextOps 1.0.0.
 
 For: AI platform leads, architects, and governance teams building or evaluating policy-bounded AI systems.
 
@@ -24,9 +24,9 @@ This is the unifying principle across all projects. LLMs interpret and narrate. 
 
 ## The Stack
 
-- [ContextOps](https://github.com/kannanokannan/ContextOps): How an organisation governs its AI context — specification. Status: 0.2.0.
-- [ContextBoundary](https://github.com/kannanokannan/ContextBoundary): Where data is allowed to flow — specification. Status: 1.0.0.
-- [contextboundary-gw](https://github.com/kannanokannan/contextboundary-gw): Reference gateway and conformance suite for ContextBoundary. Status: v2.0.0.
+- [ContextOps](https://github.com/kannanokannan/ContextOps): How an organisation governs its AI context — specification. Status: 1.0.0.
+- [ContextBoundary](https://github.com/kannanokannan/ContextBoundary): Where data is allowed to flow — specification. Status: 1.1.0.
+- [contextboundary-gw](https://github.com/kannanokannan/contextboundary-gw): Reference gateway and conformance suite for ContextBoundary. Status: v2.1.1.
 - [Sthala](https://github.com/kannanokannan/Sthala): Governed runtime placement — reference implementation. Status: v0.1 Alpha.
 - [Griha](https://github.com/kannanokannan/Griha): Worked example for home and edge — reference implementation. Status: Proof of concept.
 
@@ -41,7 +41,7 @@ ContextBoundary is deployment-agnostic. ContextOps and ContextBoundary are the s
 - [STACK_MANAGEMENT.md](https://github.com/kannanokannan/context-stack/blob/main/STACK_MANAGEMENT.md): Operating model for managing the repos as one stack
 - [REPO_MAP.md](https://github.com/kannanokannan/context-stack/blob/main/REPO_MAP.md): Repo ownership boundaries
 - [RELEASE_CHECKLIST.md](https://github.com/kannanokannan/context-stack/blob/main/RELEASE_CHECKLIST.md): Pre-flight and release checks
-- [VERSIONING.md](https://github.com/kannanokannan/context-stack/blob/main/VERSIONING.md): How documents and Core releases are versioned; ContextBoundary 1.0.0 is released, Core 1.0 is not yet cut
+- [VERSIONING.md](https://github.com/kannanokannan/context-stack/blob/main/VERSIONING.md): How documents and Core releases are versioned; Core 1.0.0 is cut (core/1.0.0.yaml)
 
 ## Authority Boundaries
 
