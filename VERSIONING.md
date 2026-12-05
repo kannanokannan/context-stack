@@ -76,7 +76,7 @@ Updated 2026-12-04. Reconciled fully when Core 1.0 is cut:
 | Surface | Says | Meaning under this policy |
 |---|---|---|
 | ContextBoundary document headers | 1.0.0 (tag `v1.0.0`, `RELEASES.md`) | Document versions. Authoritative |
-| ContextOps document headers and `framework.yaml` | 0.x / `version: 0.1` | ContextOps framework version. No stability promise |
+| ContextOps document headers and `framework.yaml` | 0.2.0 (normative pass, declaration-only conformance) | ContextOps framework version. No stability promise until 1.0.0 |
 | `contextboundary-gw` | `v2.0.0` (git tag) | Software version of the reference gateway. Not a specification version |
 | This repository's README and `llms.txt` | "coordination baseline: v0.2" | The 2026-06-14 baseline decision. Not a release |
 | Core | none | No Core release has been cut |
